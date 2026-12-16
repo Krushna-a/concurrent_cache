@@ -5,6 +5,8 @@ A production-ready, thread-safe, bounded cache implementation in C++ featuring *
 ## Why This Project?
 
 Traditional LRU caches have a critical flaw: **every read is a write**. Each `get()` operation must update the recency list under a global lock, causing threads to serialize even on read-heavy workloads. This cache solves that problem.
+<img width="5100" height="3496" alt="krushna-a-concurrent_cache-diagram" src="https://github.com/user-attachments/assets/a22c1969-6fbe-43ff-90ac-3b1a9fee73ec" />
+
 
 ## Key Features
 
